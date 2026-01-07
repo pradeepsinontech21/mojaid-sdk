@@ -1,0 +1,2 @@
+# mojaid-sdk
+moja plugin 
